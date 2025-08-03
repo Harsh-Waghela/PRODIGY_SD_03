@@ -1,0 +1,136 @@
+html {
+  font-size: 14px;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+html {
+  position: relative;
+  min-height: 100%;
+}
+
+body {
+  margin-bottom: 60px;
+  background-color:#258cfb;
+}
+
+h1{
+    color:#ebdd56;
+    margin:2%;
+}
+
+a{
+    background-color:#1bd2ac;
+    color:#f9f189;
+    border-radius:25px;
+    padding:1%;
+    margin:1%;
+}
+
+/* Table container background */
+.table-container {
+    background: #5befc2; /* main blue */
+    padding: 32px 0;
+    min-height: 90vh;
+}
+
+/* Table styling */
+.cool-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    background: #22a7f0;
+    border-radius: 14px;
+    box-shadow: 0 8px 30px rgba(40,93,163,0.07);
+    overflow: hidden;
+}
+
+    .cool-table thead {
+        background: #00cfff; /* Lighter blue for heading */
+    }
+
+        .cool-table thead th {
+            color: #fff800; /* Bright yellow for headers */
+            font-size: 19px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            padding: 12px 24px;
+            text-align: left;
+            border-bottom: 2px solid #21b5f3;
+        }
+
+    /* Table rows and cells */
+    .cool-table tr {
+        transition: background 0.15s;
+    }
+
+    .cool-table tbody tr:nth-child(odd) {
+        background: #4fc3f7; /* lighter row background */
+    }
+
+    .cool-table tbody tr:nth-child(even) {
+        background: #2196f3;
+    }
+
+    .cool-table td {
+        color: #fff;
+        padding: 10px 20px;
+        font-size: 17px;
+    }
+
+    .cool-table tr:hover {
+        background: #6fffe9;
+        color: #222;
+    }
+
+/* Button styles */
+.btn-table {
+    background: #54e87a;
+    color: #fff;
+    border: none;
+    border-radius: 18px;
+    padding: 4px 14px;
+    margin-right: 8px;
+    font-weight: 600;
+    transition: background 0.2s, color 0.2s;
+    box-shadow: 0 2px 8px rgba(48,232,122,0.08);
+}
+
+    .btn-table:hover {
+        background: #03d160;
+        color: #fff800; /* bright yellow-green on hover */
+        text-decoration: none;
+    }
+
+.btn-delete {
+    background: #ff1744 !important;
+    color: #fff800 !important;
+}
+
+.btn-details {
+    background: #00e9ff !important;
+    color: #000 !important;
+}
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+    .cool-table th, .cool-table td {
+        padding: 8px 4px;
+        font-size: 15px;
+    }
+}
+
+.btn-primary {
+    color: #fff;
+    background-color: #0d6efd;
+    border-color: #0d6efd;
+    margin: 5%;
+}
